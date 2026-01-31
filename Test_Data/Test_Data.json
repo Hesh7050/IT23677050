@@ -1,0 +1,179 @@
+[
+  {
+    "id": "Pos_Fun_0001",
+    "input": "mama gamanak yanavaa",
+    "expected": "මම ගමනක් යනවා"
+  },
+  {
+    "id": "Pos_Fun_0002",
+    "input": "Oyaata kohomadha?",
+    "expected": "ඔයාට කොහොමද?"
+  },
+  {
+    "id": "Pos_Fun_0003",
+    "input": "api biima bonna yanavaa saha passe kathaa karanavaa",
+    "expected": "අපි බීම බොන්න යනවා සහ පස්සෙ කතා කරනවා"
+  },
+  {
+    "id": "Pos_Fun_0004",
+    "input": "oya yanakan mama balan innavaa",
+    "expected": "ඔය යනකන් මම බලන් ඉන්නවා"
+  },
+  {
+    "id": "Pos_Fun_0005",
+    "input": "vahaama navathinna",
+    "expected": "වහාම නවතින්න"
+  },
+  {
+    "id": "Pos_Fun_0006",
+    "input": "mata ehema karanne naehae",
+    "expected": "මට එහෙම කරන්නේ නැහැ"
+  },
+  {
+    "id": "Pos_Fun_0007",
+    "input": "karuNaakaralaa apita podi udhavvak karanna puluvandha?",
+    "expected": "කරුණාකරලා අපිට පොඩි උදව්වක් කරන්න පුලුවන්ද?"
+  },
+  {
+    "id": "Pos_Fun_0008",
+    "input": "mehema karapan",
+    "expected": "මෙහෙම කරපන්"
+  },
+  {
+    "id": "Pos_Fun_0009",
+    "input": "mama heta vaeda karanavaa",
+    "expected": "මම හෙට වැඩ කරනවා"
+  },
+  {
+    "id": "Pos_Fun_0010",
+    "input": "api iiyee nuvara giyaa",
+    "expected": "අපි ඊයේ නුවර ගියා"
+  },
+  {
+    "id": "Pos_Fun_0011",
+    "input": "mama adha enavaa",
+    "expected": "මම අද එනවා"
+  },
+  {
+    "id": "Pos_Fun_0012",
+    "input": "api yamu",
+    "expected": "අපි යමු"
+  },
+  {
+    "id": "Pos_Fun_0013",
+    "input": "hari hari lassanai",
+    "expected": "හරි හරි ලස්සනෛ"
+  },
+  {
+    "id": "Pos_Fun_0014",
+    "input": "mamagedharayanavaa",
+    "expected": "මමගෙදරයනවා"
+  },
+  {
+    "id": "Pos_Fun_0015",
+    "input": "zoom meeting ekak thiyenavaa",
+    "expected": "zoom meeting එකක් තියෙනවා",
+    "expectedAlternatives": ["zoom මීටින්ග් එකක් තියෙනවා"]
+  },
+  {
+    "id": "Pos_Fun_0016",
+    "input": "api kandy yanna hadhanavaa",
+    "expected": "අපි kandy යන්න හදනවා"
+  },
+  {
+    "id": "Pos_Fun_0017",
+    "input": "Rs. 5000k gannavaa",
+    "expected": "Rs. 5000ක් ගන්නවා"
+  },
+  {
+    "id": "Pos_Fun_0018",
+    "input": "1.30 AM enna",
+    "expected": "1.30 AM එන්න"
+  },
+  {
+    "id": "Pos_Fun_0019",
+    "input": "mama ehaata yanavaa",
+    "expected": "මම එහාට යනවා"
+  },
+  {
+    "id": "Pos_Fun_0020",
+    "input": "mama pahalata yanavaa      oyaa enavadha",
+    "expected": "මම පහලට යනවා      ඔයා එනවද"
+  },
+  {
+    "id": "Pos_Fun_0021",
+    "input": "puLuvannam mata eeka evanna",
+    "expected": "පුළුවන්නම් මට ඒක එවන්න"
+  },
+  {
+    "id": "Pos_Fun_0022",
+    "input": "mata eeka  dharaaganna baee",
+    "expected": "මට ඒක  දරාගන්න බෑ"
+  },
+  {
+    "id": "Pos_Fun_0023",
+    "input": "ela machan supiri",
+    "expected": "එල මචන් සුපිරි"
+  },
+  {
+    "id": "Pos_Fun_0024",
+    "input": "mama heta gedhara yanavaa,mama giyaata passee aayee ennee dhavas thunakata passee, ee enakota mata mee tika hadhalaa ivara karalaa thiyanna,mokadha mata ee tika karanna vena dhavasak hoyanna amaaruyi",
+    "expected": "මම හෙට ගෙදර යනවා,මම ගියාට පස්සේ ආයේ එන්නේ දවස් තුනකට පස්සේ, ඒ එනකොට මට මේ ටික හදලා ඉවර කරලා තියන්න,මොකද මට ඒ ටික කරන්න වෙන දවසක් හොයන්න අමාරුයි"
+  },
+  {
+    "id": "Neg_Fun_0001",
+    "input": "matabaniskannaoonee",
+    "expected": "මටබනිස්කන්නඕනේ"
+  },
+  {
+    "id": "Neg_Fun_0002",
+    "input": "hari hari hari hari lassanai",
+    "expected": "හරි හරි හරි හරි ලස්සනෛ"
+  },
+  {
+    "id": "Neg_Fun_0003",
+    "input": "machan mama adha office meeting ekata late venna puLuvan mokadha traffic godak thiyenavaa. Zoom link eka email karala evanna puLuvannam hari. Mama enakota laptop eka open karanna puLuvan naththan WhatsApp ekata msg ekak daanna.",
+    "expected": "මචන් මම අද office meeting එකට late වෙන්න පුළුවන් මොකද traffic ගොඩක් තියෙනවා. Zoom link එක email කරල එවන්න පුළුවන්නම් හරි. මම එනකොට laptop එක open කරන්න පුළුවන් නත්තන් WhatsApp එකට ම්ස්ග් එකක් ඩාන්න."
+  },
+  {
+    "id": "Neg_Fun_0004",
+    "input": "adoo machan eka tikak amarui vagee",
+    "expected": "අඩෝ මචන් එක ටිකක් අමරුඉ වගේ"
+  },
+  {
+    "id": "Neg_Fun_0005",
+    "input": "mam kadeeta yanva",
+    "expected": "mam කඩේට යන්ව"
+  },
+  {
+    "id": "Neg_Fun_0006",
+    "input": "mama kadeeta yanavaa\n\n\noyaa enavadha",
+    "expected": "මම කඩේට යනවා\n\n\nඔයා එනවද"
+  },
+  {
+    "id": "Neg_Fun_0007",
+    "input": "mama 123yanavaa",
+    "expected": "මම 123යනවා"
+  },
+  {
+    "id": "Neg_Fun_0008",
+    "input": "mama heta giyaa",
+    "expected": "මම හෙට ගියා"
+  },
+  {
+    "id": "Neg_Fun_0009",
+    "input": "mama pahalata yanavaa!!!???",
+    "expected": "මම පහලට යනවා!!!???"
+  },
+  {
+    "id": "Neg_Fun_0010",
+    "input": "mama eliyata yanavaa api passe kathaa karamu ehema naththam mokadha wenne kiyala dhanne naehae hari amarui vagee api monavadha karannee kiyala hithaganna amaaruyi",
+    "expected": "මම එලියට යනවා අපි පස්සෙ කතා කරමු එහෙම නත්තම් මොකද wඑන්නෙ කියල දන්නෙ නැහැ හරි අමරුඉ වගේ අපි මොනවද කරන්නේ කියල හිතගන්න අමාරුයි"
+  },
+  {
+    "id": "Pos_UI_0001",
+    "input": "mama athulata enavaa",
+    "expected": "මම ඇතුලට එනවා",
+    "expectedAlternatives": ["මම ඇතුළට එනවා", ""]
+  }
+]
